@@ -15,14 +15,8 @@ A TypeScript-first geocoding library specializing in Australian address validati
 ## Key Features
 - Australian address validation
 - TomTom API integration
-- Dockerized testing environment
-- 100% test coverage enforcement
 
 ## Getting Started
 1. [Installation Guide](Installation)
 2. [Development Setup](Development-Setup)
 3. [Architecture Overview](Design-Choices)
-
-## Contributing
-- [Contribution Guidelines](Contributing)
-- [Code of Conduct](Code-of-Conduct)
