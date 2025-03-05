@@ -19,4 +19,4 @@ A TypeScript-first geocoding library specializing in Australian address validati
 ## Getting Started
 1. [Installation Guide](Installation)
 2. [Development Setup](Development-Setup)
-3. [Architecture Overview](Architecture Overview)
+3. [Architecture Overview](Architecture-Overview)
