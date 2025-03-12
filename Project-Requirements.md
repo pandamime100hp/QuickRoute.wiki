@@ -19,7 +19,3 @@ etc)
 6. No front-end requirements are necessary, this is purely a backend NodeJS library
 ## Getting started
 Place Search Documentation: https://developer.tomtom.com/search-api/documentation/searchservice/search-service
-
-## Mentions
-@himashan
-@jsauler
